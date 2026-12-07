@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DulceTren.Application/DulceTren.Application.csproj" />
+    <Project Path="src/DulceTren.Desktop/DulceTren.Desktop.csproj" />
+    <Project Path="src/DulceTren.Domain/DulceTren.Domain.csproj" />
+    <Project Path="src/DulceTren.Infrastructure/DulceTren.Infrastructure.csproj" />
+  </Folder>
+</Solution>

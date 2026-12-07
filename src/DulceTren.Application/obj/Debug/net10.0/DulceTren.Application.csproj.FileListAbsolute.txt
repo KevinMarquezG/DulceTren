@@ -1,0 +1,16 @@
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Application\bin\Debug\net10.0\DulceTren.Application.deps.json
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Application\bin\Debug\net10.0\DulceTren.Application.dll
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Application\bin\Debug\net10.0\DulceTren.Application.pdb
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Application\bin\Debug\net10.0\DulceTren.Domain.dll
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Application\bin\Debug\net10.0\DulceTren.Domain.pdb
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Application\obj\Debug\net10.0\DulceTren.Application.csproj.AssemblyReference.cache
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Application\obj\Debug\net10.0\DulceTren.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Application\obj\Debug\net10.0\DulceTren.Application.AssemblyInfoInputs.cache
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Application\obj\Debug\net10.0\DulceTren.Application.AssemblyInfo.cs
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Application\obj\Debug\net10.0\DulceTren.Application.csproj.CoreCompileInputs.cache
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Application\obj\Debug\net10.0\DulceTren.Application.sourcelink.json
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Application\obj\Debug\net10.0\DulceTre.7DF29680.Up2Date
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Application\obj\Debug\net10.0\DulceTren.Application.dll
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Application\obj\Debug\net10.0\refint\DulceTren.Application.dll
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Application\obj\Debug\net10.0\DulceTren.Application.pdb
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Application\obj\Debug\net10.0\ref\DulceTren.Application.dll

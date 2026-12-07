@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "DulceTren.Infrastructure/1.0.0": {
+        "dependencies": {
+          "DulceTren.Application": "1.0.0",
+          "DulceTren.Domain": "1.0.0"
+        },
+        "runtime": {
+          "DulceTren.Infrastructure.dll": {}
+        }
+      },
+      "DulceTren.Application/1.0.0": {
+        "dependencies": {
+          "DulceTren.Domain": "1.0.0"
+        },
+        "runtime": {
+          "DulceTren.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "DulceTren.Domain/1.0.0": {
+        "runtime": {
+          "DulceTren.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DulceTren.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DulceTren.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DulceTren.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

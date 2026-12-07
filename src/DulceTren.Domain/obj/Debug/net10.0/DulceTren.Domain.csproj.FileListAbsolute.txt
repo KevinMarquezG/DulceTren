@@ -1,0 +1,12 @@
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Domain\bin\Debug\net10.0\DulceTren.Domain.deps.json
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Domain\bin\Debug\net10.0\DulceTren.Domain.dll
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Domain\bin\Debug\net10.0\DulceTren.Domain.pdb
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Domain\obj\Debug\net10.0\DulceTren.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Domain\obj\Debug\net10.0\DulceTren.Domain.AssemblyInfoInputs.cache
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Domain\obj\Debug\net10.0\DulceTren.Domain.AssemblyInfo.cs
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Domain\obj\Debug\net10.0\DulceTren.Domain.csproj.CoreCompileInputs.cache
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Domain\obj\Debug\net10.0\DulceTren.Domain.sourcelink.json
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Domain\obj\Debug\net10.0\DulceTren.Domain.dll
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Domain\obj\Debug\net10.0\refint\DulceTren.Domain.dll
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Domain\obj\Debug\net10.0\DulceTren.Domain.pdb
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Domain\obj\Debug\net10.0\ref\DulceTren.Domain.dll
