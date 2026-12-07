@@ -396,6 +396,12 @@
               "target": "Package",
               "version": "[8.4.2, )"
             },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[10.0.15, )"
+            },
             "Microsoft.Extensions.Hosting": {
               "target": "Package",
               "version": "[11.0.0, )"

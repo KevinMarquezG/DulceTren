@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DulceTren.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c27a60b785056a254d1edc940d039f25993b1748")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+49205d196b220b04594230f4d78fe8e34c16e90d")]
 [assembly: System.Reflection.AssemblyProductAttribute("DulceTren.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DulceTren.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
