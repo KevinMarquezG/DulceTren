@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DulceTren.Desktop")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+49205d196b220b04594230f4d78fe8e34c16e90d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+66aa643a716e3fd3f0a9aa6cb57bd460eb801a9a")]
 [assembly: System.Reflection.AssemblyProductAttribute("DulceTren.Desktop")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DulceTren.Desktop")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
