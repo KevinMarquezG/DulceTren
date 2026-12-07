@@ -16,3 +16,5 @@ C:\DulceTrenSoftware\DulceTren\src\DulceTren.Infrastructure\obj\Debug\net10.0\Du
 C:\DulceTrenSoftware\DulceTren\src\DulceTren.Infrastructure\obj\Debug\net10.0\refint\DulceTren.Infrastructure.dll
 C:\DulceTrenSoftware\DulceTren\src\DulceTren.Infrastructure\obj\Debug\net10.0\DulceTren.Infrastructure.pdb
 C:\DulceTrenSoftware\DulceTren\src\DulceTren.Infrastructure\obj\Debug\net10.0\ref\DulceTren.Infrastructure.dll
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Infrastructure\bin\Debug\net10.0\DulceTren.Infrastructure.runtimeconfig.json
+C:\DulceTrenSoftware\DulceTren\src\DulceTren.Infrastructure\obj\Debug\net10.0\DulceTren.Infrastructure.genruntimeconfig.cache
